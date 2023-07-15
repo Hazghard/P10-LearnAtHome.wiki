@@ -1,4 +1,5 @@
 User stories
+
 En tant qu'utilisateur, je veux accèder au formulaire d'inscription :
 Etant donné que j'arrive sur la page de connection, je vois un formulaire de connection, deux boutons ("Se connecter" et "S'inscrire") et un lien "Mot de passe oublié ?"
 
