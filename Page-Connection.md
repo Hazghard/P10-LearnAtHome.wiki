@@ -1,6 +1,7 @@
 ## User stories
 
-En tant qu'utilisateur, je veux accèder au formulaire d'inscription :
+### En tant qu'utilisateur (Apprenant ou Bénévole), je charge la page de login de la plateforme :
+
 Etant donné que j'arrive sur la page de connection, je vois un formulaire de connection, deux boutons ("Se connecter" et "S'inscrire") et un lien "Mot de passe oublié ?"
 
 Quand je clique sur le bouton "S'inscrire".
