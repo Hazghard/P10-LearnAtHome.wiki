@@ -1,6 +1,18 @@
 ## User stories
 
-### En tant qu'utilisateur (Apprenant ou Bénévole), je charge la page de login de la plateforme :
+### Je ne suis pas connecté, :
+
+Quand j'appuis sur le bouton de login
+
+Alors Je reste sur la page, les champs à remplis sont mis en rouge, un message m'invite à fournir les informations requises.
+
+### Je souhaite me connecter avec mes identifiants, :
+
+Quand j'appuis sur le bouton de login
+
+Alors je suis redirigé vers la page tableau de bord et mes informations sont affichées
+
+### Je suis connecté en tant qu'utilisateur (Apprenant ou Bénévole), je charge la page de login de la plateforme :
 
 Etant donné que j'arrive sur la page de connection, je vois un formulaire de connection, deux boutons ("Se connecter" et "S'inscrire") et un lien "Mot de passe oublié ?"
 
