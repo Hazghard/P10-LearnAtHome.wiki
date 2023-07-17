@@ -1,18 +1,18 @@
 ## User stories
 
-### <u>**Je ne suis pas connecté :**</u>
+### <u>**Je ne suis pas connecté**</u>
 
 Quand j'appuis sur le bouton de login
 
 Alors Je reste sur la page, les champs à remplis sont mis en rouge, un message m'invite à fournir les informations requises.
 
-### <u>**Je souhaite me connecter avec mes identifiants :**</u>
+### <u>**Je souhaite me connecter avec mes identifiants**</u>
 
 Quand j'appuis sur le bouton de login
 
 Alors je suis redirigé vers la page tableau de bord et mes informations sont affichées
 
-### <u>**Je souhaite me connecter avec l'un de mes login via OAuth :**</u>
+### <u>**Je souhaite me connecter avec l'un de mes login via OAuth**</u>
 
 Quand j'appuis sur le bouton de login
 
@@ -20,13 +20,13 @@ Alors je suis redirigé vers une modale ou page me permettant de saisir mes info
 * Si la requête est un "success" alors je suis connecté
 * Si la requête "fail" je reviens sur la page de login et les information de l'échec me sont fournies
 
-### <u>**J'ai oublié mon mot de passe  :**</u>
+### <u>**J'ai oublié mon mot de passe**</u>
 
 Quand j'appuis sur l'option "mot de passe oublié"
 
 Alors la modale de la page login change et les informations à fournir sont indiquée.
 Puis je soumet le formulaire et : 
-* Si les option donnent un resultat positif, un formulaire pour changer le mot de passe est fait
+* Si les option donnent un résultat positif, un formulaire pour changer le mot de passe est fait
 * Sinon je reviens sur la page de login et les information de l'échec me sont fournies
 
 ### <u>**J'ai rempli le formulaire de connexion mais n'ai pas coché la case "I agree the Terms and Conditions"**</u>
