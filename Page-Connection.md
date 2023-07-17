@@ -1,12 +1,12 @@
 ## User stories
 
-### Je ne suis pas connecté :
+**### Je ne suis pas connecté :**
 
 Quand j'appuis sur le bouton de login
 
 Alors Je reste sur la page, les champs à remplis sont mis en rouge, un message m'invite à fournir les informations requises.
 
-### Je souhaite me connecter avec mes identifiants :
+**### Je souhaite me connecter avec mes identifiants :**
 
 Quand j'appuis sur le bouton de login
 
