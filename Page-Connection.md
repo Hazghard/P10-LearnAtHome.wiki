@@ -46,7 +46,8 @@ Alors le formulaire est mis à jour avec les informations à renseigner
 Quand j'appuis sur le bouton sign-in
 
 Alors le formulaire est vérifié et si les informations sont correctement renseignée, la procédure d'enregistrement prends effet
-*      Reste à définir si besoin de procéder à une vérification par email ?
+*      Reste à définir si besoin de procéder à une vérification par email ? [KanbanCard](https://github.com/users/Hazghard/projects/2/views/1?pane=issue&itemId=33499640)
+
 
 Si les informations sont mauvaise, les mauvais champs sont mis en rouge et une information pour chaque erreur m'est affichée
 
