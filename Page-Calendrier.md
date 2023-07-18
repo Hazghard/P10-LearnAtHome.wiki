@@ -20,6 +20,8 @@ Quand j'appuis sur l'un des boutons "<", ">", "Today", "Month", "Week" ou "Day"
 
 Alors L'action relative à la mise à jour du format de calendrier est réalisé.
 De plus, les information (évènements) sont mis à jour pour réaffichage
+NB : Les boutons "<", ">" feront défiler mois, semaines, jours en fonction de l'option d'affichage choisie
+NB2 : Le bouton "Today" Permet de réafficher dans la vue le jour courant
 
 ### <u>**Je suis sur la page Calendrier - Je souhaite visualiser un évènement**</u>
 
